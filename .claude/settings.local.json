@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bundle install *)",
+      "Bash(bundle config *)",
+      "Read(//usr/local/bundle/**)"
+    ]
+  }
+}
